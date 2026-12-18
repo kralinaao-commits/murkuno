@@ -1,0 +1,51 @@
+h1,h3{
+	text-align:center;
+	color:#8B2635;
+}
+p {
+	text-indent:50px;
+	font-size:20px;
+}
+img {
+	width:1920px;
+}
+table {
+	width:65%;
+	margin:30px auto;
+	border:1px solid #8B2635;
+	border-collapse:collapse;
+}
+th {
+	border:1px solid #8B2635;
+	height:45px;
+	font-size:20px;
+	background-color:#292329;
+}
+td {
+	vertical-align:top;
+	border:1px solid #8B2635;
+	height:35px;
+	padding:8px;
+	font-size:18px;
+}
+body {
+	/*background-color:#202124;*/ 
+	background-image:url('https://sun9-7.vkuserphoto.ru/s/v1/ig2/-d4fwMbgqYgJpg3cN71q3aNr6nld-HHcBzAUnT3Ff_sQOVjuAMScAS-ouLzmiLPkIcnQzk_OyZKoBbRl8_uXZfeeHCCr-Q.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1672x941&from=bu&u=KIguquxjWtNdQNXkrczik5o3-xHVHRHXD-GofGZ3kRc&cs=1672x0');
+	background-size:100%;
+	color:#D0CCC5;
+	background-attachment:fixed;
+}
+a {
+	color:#B8AFA3
+}
+h1 {
+	font-size:40px;
+}
+h3 {
+	font-size:30px;
+}
+ul {
+	font-size:20px;
+	list-style:url('Image20261218200644.png');
+}
+	
